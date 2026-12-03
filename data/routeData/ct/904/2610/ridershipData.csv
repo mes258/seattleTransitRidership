@@ -1,0 +1,41 @@
+serviceChangeNum,routeNum,direction,stopId,stopName,stopOrderNum,timeOfDay,tripBoardings,tripAlightings,departingLoad,dailyBoardings,dailyAlightings
+2610,904,I,2883,Marysville at Cedar and Grove Park & Ride Bay 1,0,XNT,2.833,0.000,2.833,6.182,0.000
+2610,904,I,2490,10th St & Ash Ave,1,XNT,0.000,0.000,2.833,0.000,0.000
+2610,904,I,2517,Marysville Ash Ave Park & Ride Bay 1,2,XNT,2.500,0.125,5.208,5.455,0.273
+2610,904,I,2465,4th St & Beach Ave,3,XNT,0.229,0.000,5.438,0.500,0.000
+2610,904,I,1397,I-5 & Marine Dr NE Flyer Stop,4,XNT,0.708,0.271,5.875,1.545,0.591
+2610,904,I,3302,I-5 & 41st St,5,XNT,0.000,0.000,5.800,0.000,0.000
+2610,904,I,2868,South Everett Fwy Station Bay 3,6,XNT,0.125,0.792,3.042,0.136,0.864
+2610,904,I,3311,Lynnwood City Center Station Bay A7,7,XNT,0.000,3.042,0.000,0.000,3.318
+2610,904,I,2868,South Everett Fwy Station Bay 3,6,AM,2.760,1.433,8.400,23.833,12.379
+2610,904,I,3311,Lynnwood City Center Station Bay A7,7,AM,0.000,8.491,0.000,0.000,72.561
+2610,904,I,2883,Marysville at Cedar and Grove Park & Ride Bay 1,0,AM,3.476,0.000,3.476,30.182,0.000
+2610,904,I,2490,10th St & Ash Ave,1,AM,0.005,0.052,3.429,0.045,0.455
+2610,904,I,2517,Marysville Ash Ave Park & Ride Bay 1,2,AM,2.822,0.005,6.246,24.500,0.045
+2610,904,I,2465,4th St & Beach Ave,3,AM,0.226,0.005,6.489,1.955,0.045
+2610,904,I,1397,I-5 & Marine Dr NE Flyer Stop,4,AM,0.431,0.026,6.869,3.742,0.227
+2610,904,I,3302,I-5 & 41st St,5,AM,0.000,0.000,6.990,0.000,0.000
+2610,904,I,2868,South Everett Fwy Station Bay 3,6,MID,2.417,0.292,8.833,2.636,0.318
+2610,904,I,3311,Lynnwood City Center Station Bay A7,7,MID,0.000,8.833,0.000,0.000,9.636
+2610,904,O,2114,Lynnwood City Center Station Bay D2,0,MID,5.769,0.000,5.769,3.409,0.000
+2610,904,O,3343,South Everett Fwy Station Bay 5,1,PM,0.695,2.254,5.095,5.975,19.364
+2610,904,O,3301,I-5 & 41st St,2,PM,0.000,0.000,5.038,0.000,0.000
+2610,904,O,2263,I-5 & 4th St,3,PM,0.000,0.000,5.075,0.000,0.000
+2610,904,O,2571,Cedar Ave & 5th St,4,PM,0.016,0.888,4.228,0.136,7.626
+2610,904,O,2490,10th St & Ash Ave,5,PM,0.000,0.098,4.132,0.000,0.838
+2610,904,O,2517,Marysville Ash Ave Park & Ride Bay 1,6,PM,0.026,1.951,2.212,0.227,16.758
+2610,904,O,841,Cedar Ave & 10th St,7,PM,0.000,0.005,2.206,0.000,0.045
+2610,904,O,419,Marysville at Cedar and Grove Park & Ride Bay 4,8,PM,0.000,2.200,0.011,0.000,18.904
+2610,904,O,2114,Lynnwood City Center Station Bay D2,0,PM,7.424,0.000,7.424,31.045,0.000
+2610,904,O,2114,Lynnwood City Center Station Bay D2,0,XEV,3.615,0.000,3.615,2.136,0.000
+2610,904,O,3343,South Everett Fwy Station Bay 5,1,XEV,0.360,1.640,1.840,0.409,1.864
+2610,904,O,3301,I-5 & 41st St,2,XEV,0.000,0.000,1.750,0.000,0.000
+2610,904,O,2263,I-5 & 4th St,3,XEV,0.000,0.000,1.917,0.000,0.000
+2610,904,O,2571,Cedar Ave & 5th St,4,XEV,0.000,0.960,0.880,0.000,1.091
+2610,904,O,2490,10th St & Ash Ave,5,XEV,0.000,0.000,0.880,0.000,0.000
+2610,904,O,2517,Marysville Ash Ave Park & Ride Bay 1,6,XEV,0.000,0.120,0.760,0.000,0.136
+2610,904,O,841,Cedar Ave & 10th St,7,XEV,0.000,0.040,0.720,0.000,0.045
+2610,904,O,419,Marysville at Cedar and Grove Park & Ride Bay 4,8,XEV,0.000,0.720,0.000,0.000,0.818
+2610,904,O,2120,Lynnwood City Center Station Bay B4,0,MID,3.545,0.000,3.545,1.773,0.000
+2610,904,O,2120,Lynnwood City Center Station Bay B4,0,PM,6.347,0.000,6.342,21.061,0.000
+2610,904,O,2120,Lynnwood City Center Station Bay B4,0,XEV,2.636,0.000,2.636,1.318,0.000

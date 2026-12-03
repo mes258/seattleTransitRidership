@@ -1,7 +1,7 @@
 import pandas as pd
 import os
 #rawDataFilePath = "../../data/rawData/ct/Stop_Activity_ST.xlsx"
-rawDataFilePath = "../../data/rawData/ct/Stop_Activity_CT.xlsx"
+rawDataFilePath = "../../data/rawData/ct/Stop_Activity.xlsx"
 
 # st: 3 sheets, ct: 6 sheets. 
 excelSheetNum = 0
