@@ -542,9 +542,11 @@ def plot_daily_ridership_comparison_from_csv(
     finally:
         plt.close(fig)
 
-# routeNumber = 182
-# agency = "kcm"
-# plot_daily_ridership_comparison_from_csv(f"../data/routeData/{agency}/{routeNumber}/243/ridershipData.csv", f"../data/routeData/{agency}/{routeNumber}/261/ridershipData.csv", agency, f"{routeNumber}", "243", "261")
+# routeNumber = 703
+# agency = "ct"
+# serviceChangeBefore = "2510"
+# serviceChangeAfter = "2610"
+# plot_daily_ridership_comparison_from_csv(f"../data/routeData/{agency}/{routeNumber}/{serviceChangeBefore}/ridershipData.csv", f"../data/routeData/{agency}/{routeNumber}/{serviceChangeAfter}/ridershipData.csv", agency, f"{routeNumber}", serviceChangeBefore, serviceChangeAfter)
 
 # Uncomment this to generate the plots for all Metro routes (also, change the service change below)
 # for routeInt in rangse(1000):
@@ -571,13 +573,13 @@ def plot_daily_ridership_comparison_from_csv(
 #       continue
 
 # Uncomment this to generate the plots for all Community Transit routes (also, change the service change below)
-for routeInt in range(99, 1000):
-  print(routeInt)
-  try:
-    plot_trip_ridership_from_csv(f"../data/routeData/ct/{routeInt}/2610/ridershipData.csv", "ct", f"{routeInt}", "2610")
-    plot_daily_ridership_from_csv(f"../data/routeData/ct/{routeInt}/2610/ridershipData.csv", "ct", f"{routeInt}", "2610")
-  except:
-    print("no 2026 data")
+# for routeInt in range(99, 1000):
+#   print(routeInt)
+#   try:
+#     plot_trip_ridership_from_csv(f"../data/routeData/ct/{routeInt}/2610/ridershipData.csv", "ct", f"{routeInt}", "2610")
+#     plot_daily_ridership_from_csv(f"../data/routeData/ct/{routeInt}/2610/ridershipData.csv", "ct", f"{routeInt}", "2610")
+#   except:
+#     print("no 2026 data")
 
 #   try:
 #     plot_trip_ridership_from_csv(f"../data/routeData/ct/{routeInt}/2410/ridershipData.csv", "ct", f"{routeInt}", "2410")
@@ -592,13 +594,13 @@ for routeInt in range(99, 1000):
 #     print("no 2025 data")
 
 # Uncomment this to generate the plots for all Community Transit operated ST routes (also, change the service change below)
-for routeInt in range(500, 599):
-  print(routeInt)
-  try:
-    plot_trip_ridership_from_csv(f"../data/routeData/st/{routeInt}/2610/ridershipData.csv", "st", f"{routeInt}", "2610")
-    plot_daily_ridership_from_csv(f"../data/routeData/st/{routeInt}/2610/ridershipData.csv", "st", f"{routeInt}", "2610")
-  except:
-    print("no 2026 data")
+# for routeInt in range(500, 599):
+#   print(routeInt)
+#   try:
+#     plot_trip_ridership_from_csv(f"../data/routeData/st/{routeInt}/2610/ridershipData.csv", "st", f"{routeInt}", "2610")
+#     plot_daily_ridership_from_csv(f"../data/routeData/st/{routeInt}/2610/ridershipData.csv", "st", f"{routeInt}", "2610")
+#   except:
+#     print("no 2026 data")
 
 #   try:
 #     plot_trip_ridership_from_csv(f"../data/routeData/st/{routeInt}/2410/ridershipData.csv", "st", f"{routeInt}", "2410")
