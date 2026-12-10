@@ -41,7 +41,8 @@ timePeriodNames = {
   "261": "Mar 28, 2026 - Aug 28, 2026",
   "2310": "October 2023",
   "2410": "October 2024",
-  "2510": "October 2025"
+  "2510": "October 2025",
+  "2610": "October 2026"
 }
 
 # Set the stop name label size based on the number of stops. 
@@ -541,12 +542,14 @@ def plot_daily_ridership_comparison_from_csv(
     finally:
         plt.close(fig)
 
-routeNumber = 182
-agency = "kcm"
-plot_daily_ridership_comparison_from_csv(f"../data/routeData/{agency}/{routeNumber}/243/ridershipData.csv", f"../data/routeData/{agency}/{routeNumber}/261/ridershipData.csv", agency, f"{routeNumber}", "243", "261")
+# routeNumber = 703
+# agency = "ct"
+# serviceChangeBefore = "2510"
+# serviceChangeAfter = "2610"
+# plot_daily_ridership_comparison_from_csv(f"../data/routeData/{agency}/{routeNumber}/{serviceChangeBefore}/ridershipData.csv", f"../data/routeData/{agency}/{routeNumber}/{serviceChangeAfter}/ridershipData.csv", agency, f"{routeNumber}", serviceChangeBefore, serviceChangeAfter)
 
 # Uncomment this to generate the plots for all Metro routes (also, change the service change below)
-# for routeInt in range(1000):
+# for routeInt in rangse(1000):
 #   print(routeInt)
 #   try:
 #     plot_trip_ridership_from_csv(f"../data/routeData/kcm/{routeInt}/261/ridershipData.csv", "kcm", f"{routeInt}", "261")
@@ -573,10 +576,10 @@ plot_daily_ridership_comparison_from_csv(f"../data/routeData/{agency}/{routeNumb
 # for routeInt in range(99, 1000):
 #   print(routeInt)
 #   try:
-#     plot_trip_ridership_from_csv(f"../data/routeData/ct/{routeInt}/2310/ridershipData.csv", "ct", f"{routeInt}", "2310")
-#     plot_daily_ridership_from_csv(f"../data/routeData/ct/{routeInt}/2310/ridershipData.csv", "ct", f"{routeInt}", "2310")
+#     plot_trip_ridership_from_csv(f"../data/routeData/ct/{routeInt}/2610/ridershipData.csv", "ct", f"{routeInt}", "2610")
+#     plot_daily_ridership_from_csv(f"../data/routeData/ct/{routeInt}/2610/ridershipData.csv", "ct", f"{routeInt}", "2610")
 #   except:
-#     print("no 2023 data")
+#     print("no 2026 data")
 
 #   try:
 #     plot_trip_ridership_from_csv(f"../data/routeData/ct/{routeInt}/2410/ridershipData.csv", "ct", f"{routeInt}", "2410")
@@ -594,10 +597,10 @@ plot_daily_ridership_comparison_from_csv(f"../data/routeData/{agency}/{routeNumb
 # for routeInt in range(500, 599):
 #   print(routeInt)
 #   try:
-#     plot_trip_ridership_from_csv(f"../data/routeData/st/{routeInt}/2310/ridershipData.csv", "st", f"{routeInt}", "2310")
-#     plot_daily_ridership_from_csv(f"../data/routeData/st/{routeInt}/2310/ridershipData.csv", "st", f"{routeInt}", "2310")
+#     plot_trip_ridership_from_csv(f"../data/routeData/st/{routeInt}/2610/ridershipData.csv", "st", f"{routeInt}", "2610")
+#     plot_daily_ridership_from_csv(f"../data/routeData/st/{routeInt}/2610/ridershipData.csv", "st", f"{routeInt}", "2610")
 #   except:
-#     print("no 2023 data")
+#     print("no 2026 data")
 
 #   try:
 #     plot_trip_ridership_from_csv(f"../data/routeData/st/{routeInt}/2410/ridershipData.csv", "st", f"{routeInt}", "2410")

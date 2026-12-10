@@ -1,5 +1,5 @@
 import csv
-from datetime import datetime
+from datetime import datetime, time
 from collections import defaultdict
 import os
 
@@ -13,7 +13,7 @@ def get_day_type(date):
         return "Weekday"
 
 def get_time_period(time_str):
-    time = datetime.strptime(time_str, "%H:%M:%S").time()
+    time = datetime.strptime(time_str, "%Y-%m-%d %H:%M:%S").time()
     if time < datetime.strptime("05:00:00", "%H:%M:%S").time():
         return "XNT"
     elif time < datetime.strptime("09:00:00", "%H:%M:%S").time():
@@ -43,7 +43,7 @@ def get_input_data(filePath:str):
       for row in reader:
           if row["ACT_DEPTIME"] and row["OPERATION_DATE"]:
               try:
-                  date_obj = datetime.strptime(row["OPERATION_DATE"], "%Y-%m-%d").date()
+                  date_obj = datetime.strptime(row["OPERATION_DATE"], "%Y-%m-%d %H:%M:%S").date()
                   row["DATE"] = date_obj
                   row["DAY_TYPE"] = get_day_type(date_obj)
                   row["ALIGHTINGS"] = float(row["ALIGHTINGS"])
@@ -162,8 +162,8 @@ def runAggregationForRoute(routeId, month, year):
 
 
 #Edit these
-routeIds = ["271"]
-years = ["2023", "2024", "2025"]
+# routeIds = ["103"]
+years = ["2026"]
 months = ["10"]
 
 #for routeId in routeIds:
